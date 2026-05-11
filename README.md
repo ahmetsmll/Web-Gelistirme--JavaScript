@@ -3,7 +3,7 @@
 Bu proje, ReactJS ve Bootstrap 5 kullanılarak geliştirilmiş, CRUD işlemlerini destekleyen bir personel yönetim uygulamasıdır.
 
 ## 🚀 Canlı Demo
-[https://personel-management.netlify.app/]
+https://personel-management.netlify.app/
 
 ## 📸 Ekran Görüntüsü
 ![Uygulama Arayüzü](personel-management.png)
